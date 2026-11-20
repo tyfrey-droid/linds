@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sister Brief — Week of November 13 – 19, 2026</title>
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('brief-theme');
+    if (t !== 'light' && t !== 'dark') t = 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root[data-theme="dark"]{
+    --bg:#14140f; --surface:#1c1c18; --text:#ebe9e2; --muted:#9a9890;
+    --rule:#33332c; --link:#8ab4f8; --link-hover:#f0a5b0; --body-text:#d8d6cf;
+  }
+  :root[data-theme="light"]{
+    --bg:#f5f4f0; --surface:#ffffff; --text:#1a1a18; --muted:#6b6b66;
+    --rule:#d8d7d2; --link:#1a3a8f; --link-hover:#c41230; --body-text:#1a1a18;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--body-text);
+    font-family:'IBM Plex Sans',sans-serif; font-weight:400;
+    font-size:1.125rem; line-height:1.7;
+    transition:background-color .25s ease, color .25s ease;
+  }
+  .wrap{padding:0 1.25rem 3rem;}
+  header.masthead{
+    border-bottom:2px solid var(--rule);
+    padding:1.75rem 0 1.25rem;
+    margin-bottom:0.5rem;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted);
+  }
+  .issue-title{
+    font-weight:300; font-size:1.9rem; color:var(--text);
+    margin:0.4rem 0 0.9rem; line-height:1.25;
+  }
+  .meta-row{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:1rem;
+  }
+  .gen-time{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted);
+  }
+  #theme-toggle{
+    font-family:'IBM Plex Mono',monospace; font-size:0.85rem; color:var(--muted);
+    background:none; border:1px solid var(--rule); border-radius:6px;
+    min-width:44px; min-height:44px; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    transition:background-color .25s ease, color .25s ease, border-color .25s ease;
+  }
+  #theme-toggle:hover{ color:var(--text); border-color:var(--muted); }
+
+  section.brief-section{ margin:2rem 0; }
+  h2.section-label{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted); margin:0 0 0.75rem;
+  }
+  section.brief-section > hr{
+    border:none; border-top:1px solid var(--rule); margin:2rem 0;
+  }
+  ul.bullets{ list-style:none; margin:0; padding:0; }
+  ul.bullets li{ margin:0 0 1rem; padding-left:1.1rem; position:relative; }
+  ul.bullets li::before{
+    content:"–"; position:absolute; left:0; color:var(--muted);
+  }
+  ul.bullets li strong{ font-weight:600; color:var(--text); }
+  ul.bullets li em{ color:var(--muted); }
+  a{
+    color:var(--link); text-decoration:underline; text-underline-offset:3px;
+    text-decoration-thickness:1px;
+  }
+  a:hover, a:active{ color:var(--link-hover); }
+
+  blockquote{
+    border-top:1px solid var(--rule);
+    margin:2.5rem 0 1.5rem; padding-top:1.75rem;
+    font-style:italic; text-align:center; color:var(--muted);
+    font-weight:300; font-size:1.05rem; line-height:1.8;
+  }
+  blockquote br{ content:""; }
+
+  footer{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem;
+    color:var(--muted); text-align:center; margin-top:1.5rem;
+  }
+
+  @media (min-width:700px){
+    .wrap{ max-width:720px; margin:0 auto; padding:0 1.5rem 3.5rem; }
+    header.masthead{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      padding:2.25rem 0 1.5rem;
+    }
+    .meta-row{ flex-direction:column; align-items:flex-end; gap:0.6rem; }
+    .issue-title{ margin:0.4rem 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div>
+    <div class="eyebrow">Weekly Brief</div>
+    <div class="issue-title">Week of November 13 – 19, 2026</div>
+  </div>
+  <div class="meta-row">
+    <span class="gen-time">Generated Fri, Nov 20, 2026 · 7:40&nbsp;AM PT</span>
+    <button id="theme-toggle" aria-label="Toggle light and dark theme">☀</button>
+  </div>
+</header>
+
+<section class="brief-section">
+  <h2 class="section-label">👟 Sportswear Industry</h2>
+  <ul class="bullets">
+    <li><strong>Yue Yuen's nine-month profit plunges</strong> — World Footwear reported Nov. 16 that Yue Yuen Industrial Holdings, the Hong Kong-based manufacturer that produces footwear for Nike, adidas and other major brands, posted a 51.9% drop in nine-month profit attributable to owners to $134.0 million, as footwear-manufacturing revenue fell 4.2% to $3.79 billion amid geopolitical uncertainty and more cautious order volumes from brands. (<a href="https://www.worldfootwear.com/news/yue-yuen-records-sharp-decline-in-its-nine-month-profit/11903.html">World Footwear</a>)</li>
+    <li><strong>VF Corp issues first FY28 guidance</strong> — VF Corporation, parent of The North Face, Vans and Timberland, told investors at J.P. Morgan's Global Luxury &amp; Brands Conference on Nov. 17 that it expects fiscal 2028 revenue of at least $9.8 billion and adjusted operating income of at least $850 million, while reaffirming fiscal 2027 guidance of at least 2% constant-currency revenue growth and roughly 8% adjusted operating margin. (<a href="https://www.sec.gov/Archives/edgar/data/0000103379/000010337926000142/nov17jpmfiresidepressrelea.htm">SEC filing</a>)</li>
+  </ul>
+</section>
+
+<hr>
+
+<section class="brief-section">
+  <h2 class="section-label">🤝 Community Impact &amp; CSR</h2>
+  <ul class="bullets">
+    <li><strong>Blazers Foundation grants $600K via plates</strong> — The Portland Trail Blazers Foundation told the Oregon Legislature this week that its specialty license-plate program distributed $600,000 in grants to nonprofits across Oregon and Southwest Washington this year, with 77% of recipients based outside Multnomah County; combined with roughly $400,000 raised through the team's 50/50 raffle, the team says it invested more than $2 million in nonprofits and schools during the 2025-26 season. (<a href="https://www.kptv.com/2026/11/17/trail-blazers-invest-over-2-million-nonprofits-schools/">KPTV</a>)</li>
+    <li><strong>Zupan's, Sunshine Division pack 2,000 boxes</strong> — About 50 Zupan's Markets employees volunteered Nov. 16 to help the Sunshine Division pack Thanksgiving food boxes for roughly 2,000 Portland-area families facing food insecurity, marking the grocer's 20th year supporting the charity's holiday meal program; deliveries were set for Nov. 21. (<a href="https://www.kptv.com/2026/11/17/zupans-sunshine-division-team-up-help-feed-portland-families-this-thanksgiving/">KPTV</a>, <a href="https://katu.com/news/local/zupans-and-sunshine-division-prepare-2000-thanksgiving-meal-boxes-for-local-families-portland-oregon-food-assistance">KATU</a>)</li>
+  </ul>
+</section>
+
+<hr>
+
+<section class="brief-section">
+  <h2 class="section-label">🌲 Portland</h2>
+  <ul class="bullets">
+    <li><strong>City strike stretches into second week</strong> — About 800 members of the City of Portland Professional Workers Union remained on strike into a second week, making it the longest Portland city-worker strike in recent memory; a Sunday mediation session failed to produce a deal, though the two sides narrowed their gap on wages, the dispute's core issue. (<a href="https://www.opb.org/article/2026/11/16/portland-city-strike-stretches-into-second-week/">OPB</a>, <a href="https://www.wweek.com/news/city/2026/11/17/city-workers-enter-second-week-of-strike/">Willamette Week</a>)</li>
+    <li><strong>PPS narrows closure list to 10 schools</strong> — Portland Public Schools Superintendent Kimberlee Armstrong revised her closure recommendation down to 10 elementary schools, phased in over two years, from an earlier 14-school version, after hundreds of parents and teachers packed meetings urging the board to pause the plan; the board is now set to vote Dec. 15. (<a href="https://www.kptv.com/2026/11/14/pps-revises-plan-close-10-schools-after-public-pushback/">KPTV</a>, <a href="https://www.kptv.com/2026/11/18/hundreds-ask-pps-board-pause-its-plan-close-10-elementary-schools/">KPTV</a>)</li>
+    <li><strong>County settles tear-gas suit for $9.08M</strong> — Multnomah County agreed to pay $9.08 million to settle a federal class-action lawsuit brought by people exposed to tear gas and other chemical agents during nightly 2020 protests outside the downtown Justice Center; the county did not admit liability. (<a href="https://www.kptv.com/2026/11/14/multnomah-county-settles-for-9m-with-former-jail-inmates-exposed-tear-gas-2020/">KPTV</a>)</li>
+  </ul>
+</section>
+
+<blockquote>
+  "It is a theological mistake to assume that the experience of abandonment and the absence of God is necessarily a sign of human faithlessness or human sinfulness."<br>
+  — John Swinton, <em>Finding Jesus in the Storm</em>
+</blockquote>
+
+<footer>Weekly Brief · November 20, 2026 · Sources are primary news and trade outlets</footer>
+
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  function apply(theme){
+    document.documentElement.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀' : '☾';
+  }
+  var current = document.documentElement.getAttribute('data-theme') || 'dark';
+  apply(current);
+  btn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('brief-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

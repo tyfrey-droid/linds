@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sister Brief — Week of November 27 – December 3, 2026</title>
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('brief-theme');
+    if (t !== 'light' && t !== 'dark') t = 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root[data-theme="dark"]{
+    --bg:#14140f; --surface:#1c1c18; --text:#ebe9e2; --muted:#9a9890;
+    --rule:#33332c; --link:#8ab4f8; --link-hover:#f0a5b0; --body-text:#d8d6cf;
+  }
+  :root[data-theme="light"]{
+    --bg:#f5f4f0; --surface:#ffffff; --text:#1a1a18; --muted:#6b6b66;
+    --rule:#d8d7d2; --link:#1a3a8f; --link-hover:#c41230; --body-text:#1a1a18;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--body-text);
+    font-family:'IBM Plex Sans',sans-serif; font-weight:400;
+    font-size:1.125rem; line-height:1.7;
+    transition:background-color .25s ease, color .25s ease;
+  }
+  .wrap{padding:0 1.25rem 3rem;}
+  header.masthead{
+    border-bottom:2px solid var(--rule);
+    padding:1.75rem 0 1.25rem;
+    margin-bottom:0.5rem;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted);
+  }
+  .issue-title{
+    font-weight:300; font-size:1.9rem; color:var(--text);
+    margin:0.4rem 0 0.9rem; line-height:1.25;
+  }
+  .meta-row{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:1rem;
+  }
+  .gen-time{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted);
+  }
+  #theme-toggle{
+    font-family:'IBM Plex Mono',monospace; font-size:0.85rem; color:var(--muted);
+    background:none; border:1px solid var(--rule); border-radius:6px;
+    min-width:44px; min-height:44px; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    transition:background-color .25s ease, color .25s ease, border-color .25s ease;
+  }
+  #theme-toggle:hover{ color:var(--text); border-color:var(--muted); }
+
+  section.brief-section{ margin:2rem 0; }
+  h2.section-label{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted); margin:0 0 0.75rem;
+  }
+  section.brief-section > hr{
+    border:none; border-top:1px solid var(--rule); margin:2rem 0;
+  }
+  ul.bullets{ list-style:none; margin:0; padding:0; }
+  ul.bullets li{ margin:0 0 1rem; padding-left:1.1rem; position:relative; }
+  ul.bullets li::before{
+    content:"–"; position:absolute; left:0; color:var(--muted);
+  }
+  ul.bullets li strong{ font-weight:600; color:var(--text); }
+  ul.bullets li em{ color:var(--muted); }
+  a{
+    color:var(--link); text-decoration:underline; text-underline-offset:3px;
+    text-decoration-thickness:1px;
+  }
+  a:hover, a:active{ color:var(--link-hover); }
+
+  blockquote{
+    border-top:1px solid var(--rule);
+    margin:2.5rem 0 1.5rem; padding-top:1.75rem;
+    font-style:italic; text-align:center; color:var(--muted);
+    font-weight:300; font-size:1.05rem; line-height:1.8;
+  }
+  blockquote br{ content:""; }
+
+  footer{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem;
+    color:var(--muted); text-align:center; margin-top:1.5rem;
+  }
+
+  @media (min-width:700px){
+    .wrap{ max-width:720px; margin:0 auto; padding:0 1.5rem 3.5rem; }
+    header.masthead{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      padding:2.25rem 0 1.5rem;
+    }
+    .meta-row{ flex-direction:column; align-items:flex-end; gap:0.6rem; }
+    .issue-title{ margin:0.4rem 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div>
+    <div class="eyebrow">Weekly Brief</div>
+    <div class="issue-title">Week of November 27 – December 3, 2026</div>
+  </div>
+  <div class="meta-row">
+    <span class="gen-time">Generated Fri, Dec 4, 2026 · 6:10&nbsp;AM PT</span>
+    <button id="theme-toggle" aria-label="Toggle light and dark theme">☀</button>
+  </div>
+</header>
+
+<section class="brief-section">
+  <h2 class="section-label">👟 Sportswear Industry</h2>
+  <ul class="bullets">
+    <li><em>Nothing significant this week.</em></li>
+  </ul>
+</section>
+
+<hr>
+
+<section class="brief-section">
+  <h2 class="section-label">🌲 Portland</h2>
+  <ul class="bullets">
+    <li><strong>City workers' strike ends after four weeks</strong> — The city and the City of Portland Professional Workers Union reached a tentative agreement early Tuesday, Dec. 1, after a bargaining session that ran more than 16 hours straight, ending what had become the longest Portland city strike in recent memory; the roughly 800 CPPW members kept striking pending a ratification vote later in the week. A separate LiUNA Local 483 unit reached its own tentative deal Nov. 30, averting a second strike, but the union's roughly 700-member Portland City Laborers unit still gave notice of a possible walkout today, Dec. 4, after talks over wages, outsourcing limits and seasonal-worker coverage stalled. (<a href="https://opb.org/article/2026/12/01/tentative-agreement-portland-cppw-union/">OPB</a>, <a href="https://www.wweek.com/news/city/2026/11/30/one-union-continues-to-strike-as-another-reaches-a-tentative-deal-with-the-city">Willamette Week</a>, <a href="https://katu.com/news/local/portland-laborers-union-gives-dec-4-strike-notice-amid-stalled-contract-talks">KATU</a>)</li>
+    <li><strong>$485K settlement for ex-firefighter</strong> — Portland City Council was scheduled to vote Wednesday, Dec. 3, on a $485,000 settlement of a former Portland Fire &amp; Rescue firefighter's gender discrimination and retaliation lawsuit. City risk-management staff recommended the payout after concluding Portland faced meaningful liability risk if the case went to trial. (<a href="https://www.kptv.com/2026/11/30/portland-city-council-consider-485k-settlement-firefighter-discrimination-lawsuit/">KPTV</a>)</li>
+  </ul>
+</section>
+
+<blockquote>
+  "We continually move backward and forward in time as we use our stories to describe who we were, who we are, and what we hope we will become."<br>
+  — John Swinton, <em>Dementia: Living in the Memories of God</em>
+</blockquote>
+
+<footer>Weekly Brief · December 4, 2026 · Sources are primary news and trade outlets</footer>
+
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  function apply(theme){
+    document.documentElement.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀' : '☾';
+  }
+  var current = document.documentElement.getAttribute('data-theme') || 'dark';
+  apply(current);
+  btn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('brief-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

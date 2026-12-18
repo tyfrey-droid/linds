@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sister Brief — Week of December 11 – 17, 2026</title>
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('brief-theme');
+    if (t !== 'light' && t !== 'dark') t = 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root[data-theme="dark"]{
+    --bg:#14140f; --surface:#1c1c18; --text:#ebe9e2; --muted:#9a9890;
+    --rule:#33332c; --link:#8ab4f8; --link-hover:#f0a5b0; --body-text:#d8d6cf;
+  }
+  :root[data-theme="light"]{
+    --bg:#f5f4f0; --surface:#ffffff; --text:#1a1a18; --muted:#6b6b66;
+    --rule:#d8d7d2; --link:#1a3a8f; --link-hover:#c41230; --body-text:#1a1a18;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--body-text);
+    font-family:'IBM Plex Sans',sans-serif; font-weight:400;
+    font-size:1.125rem; line-height:1.7;
+    transition:background-color .25s ease, color .25s ease;
+  }
+  .wrap{padding:0 1.25rem 3rem;}
+  header.masthead{
+    border-bottom:2px solid var(--rule);
+    padding:1.75rem 0 1.25rem;
+    margin-bottom:0.5rem;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted);
+  }
+  .issue-title{
+    font-weight:300; font-size:1.9rem; color:var(--text);
+    margin:0.4rem 0 0.9rem; line-height:1.25;
+  }
+  .meta-row{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:1rem;
+  }
+  .gen-time{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted);
+  }
+  #theme-toggle{
+    font-family:'IBM Plex Mono',monospace; font-size:0.85rem; color:var(--muted);
+    background:none; border:1px solid var(--rule); border-radius:6px;
+    min-width:44px; min-height:44px; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    transition:background-color .25s ease, color .25s ease, border-color .25s ease;
+  }
+  #theme-toggle:hover{ color:var(--text); border-color:var(--muted); }
+
+  section.brief-section{ margin:2rem 0; }
+  h2.section-label{
+    font-family:'IBM Plex Mono',monospace; font-weight:500;
+    font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--muted); margin:0 0 0.75rem;
+  }
+  section.brief-section > hr{
+    border:none; border-top:1px solid var(--rule); margin:2rem 0;
+  }
+  ul.bullets{ list-style:none; margin:0; padding:0; }
+  ul.bullets li{ margin:0 0 1rem; padding-left:1.1rem; position:relative; }
+  ul.bullets li::before{
+    content:"–"; position:absolute; left:0; color:var(--muted);
+  }
+  ul.bullets li strong{ font-weight:600; color:var(--text); }
+  ul.bullets li em{ color:var(--muted); }
+  a{
+    color:var(--link); text-decoration:underline; text-underline-offset:3px;
+    text-decoration-thickness:1px;
+  }
+  a:hover, a:active{ color:var(--link-hover); }
+
+  .note{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted);
+    margin:0 0 1.25rem; line-height:1.6;
+  }
+
+  blockquote{
+    border-top:1px solid var(--rule);
+    margin:2.5rem 0 1.5rem; padding-top:1.75rem;
+    font-style:italic; text-align:center; color:var(--muted);
+    font-weight:300; font-size:1.05rem; line-height:1.8;
+  }
+  blockquote br{ content:""; }
+
+  footer{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem;
+    color:var(--muted); text-align:center; margin-top:1.5rem;
+  }
+
+  @media (min-width:700px){
+    .wrap{ max-width:720px; margin:0 auto; padding:0 1.5rem 3.5rem; }
+    header.masthead{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      padding:2.25rem 0 1.5rem;
+    }
+    .meta-row{ flex-direction:column; align-items:flex-end; gap:0.6rem; }
+    .issue-title{ margin:0.4rem 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div>
+    <div class="eyebrow">Weekly Brief</div>
+    <div class="issue-title">Week of December 11 – 17, 2026</div>
+  </div>
+  <div class="meta-row">
+    <span class="gen-time">Generated Fri, Dec 18, 2026 · 8:10&nbsp;AM PT</span>
+    <button id="theme-toggle" aria-label="Toggle light and dark theme">☀</button>
+  </div>
+</header>
+
+<p class="note">Community Impact &amp; CSR is sitting out this issue — no story this week cleared both the reputable-source bar and the Dec. 11–17 publication window.</p>
+
+<section class="brief-section">
+  <h2 class="section-label">👟 Sportswear Industry</h2>
+  <ul class="bullets">
+    <li><strong>Crocs' 2027 outlook raised</strong> — Bank of America raised its 2027 sales estimate for Crocs on Wednesday, Dec. 16, pointing to the brand's expansion beyond its clog into new styles such as ballet flats and the Cozzzy slipper line; the firm kept its "buy" rating and EPS estimate unchanged. (<a href="https://www.proactiveinvestors.com/companies/news/1103695">Proactive Investors</a>)</li>
+    <li><strong>Adidas adds tech chief to board</strong> — Adidas's supervisory board appointed chief information officer Daniel Barnicle to the executive board for a three-year term starting Jan. 1, 2027, part of a leadership refresh that also completes CFO Birgit Kretschmer's succession of Harm Ohlmeyer at year-end; the move was tied to the company's push for faster online sales growth. (<a href="https://fashionunited.uk/news/people/adidas-appoints-technology-chief-to-executive-board/2026121491854">FashionUnited</a>, <a href="https://www.retailgazette.co.uk/blog/2026/12/adidas-hands-tech-boss-board-seat-as-online-sales-surge/">Retail Gazette</a>)</li>
+  </ul>
+</section>
+
+<hr>
+
+<section class="brief-section">
+  <h2 class="section-label">🌲 Portland</h2>
+  <ul class="bullets">
+    <li><strong>PPS board votes to close 9 schools</strong> — After a meeting that ran past midnight with hours of public protest, the Portland Public Schools board voted 4-3 in the early hours of Wednesday, Dec. 16, to approve a narrowed plan closing nine elementary schools. The district cited declining enrollment and a roughly $65 million budget shortfall; most closures take effect by fall 2027. (<a href="https://www.opb.org/article/2026/12/16/portland-school-board-narrowly-approves-plan-to-close-9-elementary-schools/">OPB</a>, <a href="https://www.kptv.com/2026/12/16/portland-school-board-votes-close-9-elementary-schools-after-hours-protests/">KPTV</a>)</li>
+    <li><strong>Mayor breaks tie, kills tax measure</strong> — Mayor Keith Wilson cast the deciding vote Thursday, Dec. 17, defeating the "Fair Share Tax," which would have raised taxes on roughly 400 large corporations while cutting business taxes for about 18,000 small businesses, and breaking a 6-6 council deadlock from Dec. 9. Five councilors had sued the city over the mayor's tie-breaking authority hours before the vote. (<a href="https://www.wweek.com/news/city/2026/12/17/fair-share-tax-dies-after-mayor-casts-tiebreaking-vote/">Willamette Week</a>, <a href="https://www.kptv.com/2026/12/17/mayor-wilson-rejects-fair-share-tax-measure-with-tiebreaking-vote/">KPTV</a>)</li>
+  </ul>
+</section>
+
+<blockquote>
+  "Action springs not from thought, but from a readiness for responsibility."<br>
+  — Dietrich Bonhoeffer, <em>Letters and Papers from Prison</em>
+</blockquote>
+
+<footer>Weekly Brief · December 18, 2026 · Sources are primary news and trade outlets</footer>
+
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  function apply(theme){
+    document.documentElement.setAttribute('data-theme', theme);
+    btn.textContent = theme === 'dark' ? '☀' : '☾';
+  }
+  var current = document.documentElement.getAttribute('data-theme') || 'dark';
+  apply(current);
+  btn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('brief-theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
